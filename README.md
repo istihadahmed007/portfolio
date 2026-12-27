@@ -11,13 +11,13 @@ Welcome to my GitHub! I’m a Marketing & Sales professional with a strong acade
   - **University:** University of Rajshahi
   - **Major:** Marketing
   - **CGPA:** 3.48 / 4.00
-  - **Year of Completion:** 2022
+  - **Year of Completion:** 2021
 
 - **Bachelor of Business Administration (BBA)**
   - **University:** University Malaysia Sarawak
   - **Major:** Marketing
   - **CGPA:** 2.83 / 4.00
-  - **Year of Completion:** 2018
+  - **Year of Completion:** 2019
 
 - **Higher Secondary Certificate (HSC)**
   - **College:** New Government Degree College
