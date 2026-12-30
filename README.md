@@ -4,7 +4,7 @@
 
 **Marketing & Sales (MBA/BBA) | Sourcing Manager | Digital Marketing | Certified Data Analytics (Power BI, SQL) | AI-Assisted Web, E-Commerce & ERP Builder**
 
-📍 Rajshahi, Bangladesh · 🌐 [azraqtrips.com](https://www.azraqtrips.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/istihad-a-1b4475153/) · 📊 [Analytics Showcase](https://pastel-pivot-point.lovable.app/) · 💻 [GitHub](https://github.com/istihadahmed007)
+📍 Rajshahi, Bangladesh · 🌐 [azraqtrips.com](https://www.azraqtrips.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/istihad-ahmed/) · 📊 [Analytics Showcase](https://pastel-pivot-point.lovable.app/) · 💻 [GitHub](https://github.com/istihadahmed007)
 
 ---
 
@@ -115,6 +115,6 @@ I am a commercial, marketing, and operations professional with over four years o
 Feel free to reach out for **Sourcing & Procurement**, **Marketing & Sales**, **Digital Marketing**, **Power BI / Data Analytics**, or **AI-Assisted Web & Travel Tech** opportunities!
 
 - 🌐 **Website:** [https://www.azraqtrips.com/](https://www.azraqtrips.com/)
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/istihad-a-1b4475153/](https://www.linkedin.com/in/istihad-a-1b4475153/)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/istihad-ahmed/](https://www.linkedin.com/in/istihad-ahmed/)
 - 💻 **GitHub:** [https://github.com/istihadahmed007](https://github.com/istihadahmed007)
 - 📊 **Power BI Showcase:** [https://pastel-pivot-point.lovable.app/](https://pastel-pivot-point.lovable.app/)
